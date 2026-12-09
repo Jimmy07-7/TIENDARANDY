@@ -35,15 +35,103 @@
     <br>
 
     <main>
-        <table align="center" border="1" cellpadding="20" cellspacing="0" width="70%" height="250">
+        <table align="center" border="1" cellpadding="20" cellspacing="0" width="70%">
             <tr>
                 <td align="center" valign="top">
                     <h2>Contacto</h2>
-                    <p>¿Tienes dudas o comentarios? Contáctanos por nuestros medios de atención.</p>
+                    <p>¿Tienes dudas sobre algún juego, reparación o apartado? Escríbenos o visítanos.</p>
+
+                    <hr><br>
+
+                    <!-- Contenido en 2 columnas: Formulario y Datos Directos -->
+                    <table border="1" cellpadding="15" cellspacing="5" width="100%">
+                        <tr valign="top">
+                            <!-- Columna Izquierda: Formulario -->
+                            <td width="55%" align="left">
+                                <h3>Envíanos un Mensaje</h3>
+                                <form action="#" method="post">
+                                    <table cellpadding="5" cellspacing="0" width="100%">
+                                        <tr>
+                                            <td><label for="nombre"><b>Nombre completo:</b></label></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="text" id="nombre" name="nombre" size="35" placeholder="Ej. Juan Pérez" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td><label for="correo"><b>Correo electrónico:</b></label></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="email" id="correo" name="correo" size="35" placeholder="tucorreo@ejemplo.com" required></td>
+                                        </tr>
+                                        <tr>
+                                            <td><label for="asunto"><b>Motivo de contacto:</b></label></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <select id="asunto" name="asunto">
+                                                    <option value="consulta">Consulta sobre un producto</option>
+                                                    <option value="apartado">Apartado de videojuegos/consola</option>
+                                                    <option value="reparacion">Cotización de reparación</option>
+                                                    <option value="otro">Otro comentario</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><label for="mensaje"><b>Mensaje:</b></label></td>
+                                        </tr>
+                                        <tr>
+                                            <td><textarea id="mensaje" name="mensaje" rows="5" cols="37" placeholder="Escribe aquí los detalles de tu consulta..." required></textarea></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <button type="submit">Enviar mensaje</button>
+                                                <button type="reset">Limpiar</button>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </form>
+                            </td>
+
+                            <!-- Columna Derecha: Medios de Atención y Ubicación -->
+                            <td width="45%" align="left">
+                                <h3>Medios de Atención</h3>
+                                <p><b>Teléfono / WhatsApp:</b><br> +52 (55) 1234-5678</p>
+                                <p><b>Correo electrónico:</b><br> contacto@tienditatiorandy.com</p>
+                                <p><b>Dirección del local:</b><br> Av. Gamer #404, Col. Centro, Local 12.</p>
+
+                                <hr>
+
+                                <h4>Redes Sociales</h4>
+                                <ul>
+                                    <li><a href="#">Facebook: /TienditaTioRandy</a></li>
+                                    <li><a href="#">Instagram: @tiendita_tiorandy</a></li>
+                                    <li><a href="#">TikTok: @tiorandygaming</a></li>
+                                </ul>
+
+                                <hr>
+
+                                <h4>¿Buscas algún juego en especial?</h4>
+                                <p><font size="2">Si no ves un título clásico en nuestro catálogo, mándanos mensaje y te ayudamos a conseguirlo sobre pedido.</font></p>
+                            </td>
+                        </tr>
+                    </table>
+
                 </td>
             </tr>
         </table>
     </main>
+
+    <br>
+
+    <footer>
+        <table align="center" border="1" cellpadding="10" cellspacing="0" width="70%">
+            <tr>
+                <td align="center">
+                    <font size="2">&copy; 2026 Tiendita tío Randy - Todos los derechos reservados.</font>
+                </td>
+            </tr>
+        </table>
+    </footer>
 
 </body>
 </html>
