@@ -35,15 +35,115 @@
     <br>
 
     <main>
-        <table align="center" border="1" cellpadding="20" cellspacing="0" width="70%" height="250">
+        <table align="center" border="1" cellpadding="20" cellspacing="0" width="70%">
             <tr>
                 <td align="center" valign="top">
-                    <h2>Productos</h2>
-                    <p>Descubre nuestro catálogo completo de productos disponibles.</p>
+                    <h2>Catálogo de Productos</h2>
+                    <p>Descubre nuestro catálogo completo de consolas, videojuegos y accesorios disponibles.</p>
+
+                    <!-- Barra de búsqueda y filtro simple -->
+                    <form action="#" method="get">
+                        <label for="buscar"><b>Buscar producto:</b></label>
+                        <input type="text" id="buscar" name="buscar" placeholder="Ej. Halo, Control, Xbox...">
+                        <select name="orden">
+                            <option value="relevancia">Ordenar por: Relevancia</option>
+                            <option value="menor">Precio: Menor a Mayor</option>
+                            <option value="mayor">Precio: Mayor a Menor</option>
+                        </select>
+                        <button type="submit">Filtrar</button>
+                    </form>
+
+                    <br><hr><br>
+
+                    <!-- Cuadrícula de Productos (2 filas x 3 columnas) -->
+                    <table border="1" cellpadding="15" cellspacing="5" width="100%">
+                        <!-- Fila 1 -->
+                        <tr align="center">
+                            <td width="33%" valign="top">
+                                <img src="https://via.placeholder.com/150x150.png?text=Consola+Xbox" alt="Consola Xbox" width="150" height="150">
+                                <h3>Consola Xbox Clásica</h3>
+                                <p><font size="2">Edición restaurada con 1 control original y cables incluidos.</font></p>
+                                <p><b>Precio: $2,500 MXN</b></p>
+                                <p><font color="green" size="2">✔ En existencia</font></p>
+                                <button type="button">Agregar al carrito</button>
+                            </td>
+
+                            <td width="33%" valign="top">
+                                <img src="https://via.placeholder.com/150x150.png?text=Control+Pro" alt="Control Inalámbrico" width="150" height="150">
+                                <h3>Control Inalámbrico Verde</h3>
+                                <p><font size="2">Ergonómico, vibración dual y batería recargable incluida.</font></p>
+                                <p><b>Precio: $1,199 MXN</b></p>
+                                <p><font color="green" size="2">✔ En existencia</font></p>
+                                <button type="button">Agregar al carrito</button>
+                            </td>
+
+                            <td width="33%" valign="top">
+                                <img src="https://via.placeholder.com/150x150.png?text=Juego+Halo" alt="Videojuego Halo" width="150" height="150">
+                                <h3>Halo: Edición Coleccionista</h3>
+                                <p><font size="2">Juego físico en caja original con manual e ilustraciones.</font></p>
+                                <p><b>Precio: $850 MXN</b></p>
+                                <p><font color="orange" size="2">⚠ Últimas 2 piezas</font></p>
+                                <button type="button">Agregar al carrito</button>
+                            </td>
+                        </tr>
+
+                        <!-- Fila 2 -->
+                        <tr align="center">
+                            <td width="33%" valign="top">
+                                <img src="https://via.placeholder.com/150x150.png?text=Audifonos+Gamer" alt="Audífonos Gamer" width="150" height="150">
+                                <h3>Diadema Gamer Pro</h3>
+                                <p><font size="2">Sonido envolvente con micrófono cancelador de ruido.</font></p>
+                                <p><b>Precio: $750 MXN</b></p>
+                                <p><font color="green" size="2">✔ En existencia</font></p>
+                                <button type="button">Agregar al carrito</button>
+                            </td>
+
+                            <td width="33%" valign="top">
+                                <img src="https://via.placeholder.com/150x150.png?text=Tarjeta+Regalo" alt="Tarjeta de Regalo" width="150" height="150">
+                                <h3>Tarjeta de Regalo $500</h3>
+                                <p><font size="2">Código digital para canjear juegos, suscripciones y DLCs.</font></p>
+                                <p><b>Precio: $500 MXN</b></p>
+                                <p><font color="green" size="2">✔ Entrega inmediata</font></p>
+                                <button type="button">Agregar al carrito</button>
+                            </td>
+
+                            <td width="33%" valign="top">
+                                <img src="https://via.placeholder.com/150x150.png?text=Base+de+Carga" alt="Base de Carga" width="150" height="150">
+                                <h3>Estación de Carga Doble</h3>
+                                <p><font size="2">Carga hasta 2 controles simultáneamente con indicador LED.</font></p>
+                                <p><b>Precio: $420 MXN</b></p>
+                                <p><font color="red" size="2">✖ Agotado temporalmente</font></p>
+                                <button type="button" disabled>Sin stock</button>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <br>
+
+                    <!-- Paginación simple -->
+                    <p>
+                        <b>Páginas:</b> 
+                        <a href="#">[1]</a> 
+                        <a href="#">2</a> 
+                        <a href="#">3</a> 
+                        <a href="#">Siguiente &raquo;</a>
+                    </p>
                 </td>
             </tr>
         </table>
     </main>
+
+    <br>
+
+    <footer>
+        <table align="center" border="1" cellpadding="10" cellspacing="0" width="70%">
+            <tr>
+                <td align="center">
+                    <font size="2">&copy; 2026 Tiendita tío Randy - Todos los derechos reservados.</font>
+                </td>
+            </tr>
+        </table>
+    </footer>
 
 </body>
 </html>
